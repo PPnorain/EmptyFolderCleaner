@@ -65,9 +65,13 @@ EmptyFolderCleaner/
 ├── requirements-dev.txt      # 打包依赖
 ├── build.bat                 # Windows 一键打包脚本
 ├── EmptyFolderCleaner.spec   # PyInstaller 配置
+├── LICENSE                   # MIT 许可证
+├── THIRD_PARTY_NOTICES.md    # 第三方依赖许可证说明
 └── README.md
 ```
 
 ## 许可
 
-尚未指定开源许可证。如需开源，请自行添加 `LICENSE` 文件（例如 MIT）。
+本项目采用 [MIT License](LICENSE)，由 PPnorain 维护。
+
+打包发布的 exe 还包含第三方依赖（PySide6/Qt、Python、PyInstaller 等），它们的许可证不受本项目 MIT 许可覆盖，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
